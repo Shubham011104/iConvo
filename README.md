@@ -5,7 +5,7 @@
 <h1 align="center">iConvo</h1>
 
 <p align="center">
-  A real-time chat application inspired by Apple iMessage — built with the MERN stack, Socket.IO &amp; Clerk.
+  A real-time chat application — built with the MERN stack, Socket.IO &amp; Clerk.
 </p>
 
 <p align="center">
