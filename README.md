@@ -5,11 +5,7 @@
 <h1 align="center">iConvo</h1>
 
 <p align="center">
-<<<<<<< HEAD
   A real-time chat application  — built with the MERN stack, Socket.IO &amp; Clerk.
-=======
-  A real-time chat application — built with the MERN stack, Socket.IO &amp; Clerk.
->>>>>>> 0b2522127771e66f08d3297aa767ce8dda3e3970
 </p>
 
 <p align="center">
